@@ -3774,5 +3774,87 @@
     "url": "https://youtu.be/suVAfWsoFxE",
     "privacy": "private",
     "uploaded_at": "2026-12-10T01:10:18Z"
+  },
+  {
+    "episode": 48,
+    "id": "2026-12-11_ep0048",
+    "date": "2026-12-11",
+    "topic": "10 Little Dinosaurs counting song",
+    "title": "Count to 10 with Baby Dinosaurs | Nursery Rhyme for Toddlers",
+    "fact": "Counting from 1 to 10 with five kinds of baby dinosaurs.",
+    "characters": [
+      "bronto",
+      "ptero",
+      "steg",
+      "trex",
+      "tri"
+    ],
+    "format": "song",
+    "segments": [
+      {
+        "segment": "intro",
+        "start": 0.0,
+        "end": 0.0147
+      },
+      {
+        "segment": "pterodactyl",
+        "start": 0.0147,
+        "end": 0.1272
+      },
+      {
+        "segment": "brontosaurus",
+        "start": 0.1272,
+        "end": 0.2396
+      },
+      {
+        "segment": "trex",
+        "start": 0.2396,
+        "end": 0.3521
+      },
+      {
+        "segment": "stegosaurus",
+        "start": 0.3521,
+        "end": 0.4646
+      },
+      {
+        "segment": "triceratops",
+        "start": 0.4646,
+        "end": 0.5771
+      },
+      {
+        "segment": "down_triceratops",
+        "start": 0.5771,
+        "end": 0.6621
+      },
+      {
+        "segment": "down_stegosaurus",
+        "start": 0.6621,
+        "end": 0.7427
+      },
+      {
+        "segment": "down_trex",
+        "start": 0.7427,
+        "end": 0.8232
+      },
+      {
+        "segment": "down_brontosaurus",
+        "start": 0.8232,
+        "end": 0.9038
+      },
+      {
+        "segment": "down_pterodactyl",
+        "start": 0.9038,
+        "end": 0.9844
+      },
+      {
+        "segment": "outro",
+        "start": 0.9844,
+        "end": 1.0
+      }
+    ],
+    "video_id": "mZQBWqhYbzY",
+    "url": "https://youtu.be/mZQBWqhYbzY",
+    "privacy": "private",
+    "uploaded_at": "2026-12-11T03:55:30Z"
   }
 ]
